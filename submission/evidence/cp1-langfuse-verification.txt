@@ -1,0 +1,23 @@
+Project: LogiX-VN-Day26
+Source: Langfuse Cloud observations and scores APIs after running src/part1_adk_tracing.py
+
+Example 1 — c22b28480710ea1a7bd8f819dc5907dd
+  AGENT agent_run [hello_agent]
+  TOOL say_hello
+  GENERATION call_llm (116 and 162 total tokens)
+
+Example 2 — 2f33ddd71c18d752445e84cfe1bce8ad
+  Trace name: hello-agent-request
+  Tags: google-adk, cookbook
+  Metadata: example=named-trace
+  Observed on the invocation, agent, tool, and generation spans.
+
+Example 3 — 2bcd189daf0703aa4da921f907beec6d
+  CHAIN invoke_workflow research_pipeline
+  AGENT agent_run [researcher] — generation: 363 total tokens
+  AGENT agent_run [writer] — generation: 834 total tokens
+
+Example 4 — f3bdec8f91112d49f875f3b295399ddf
+  Root span: adk-request
+  Score on the trace: user-feedback = 1.0 (NUMERIC)
+  Comment: The answer was helpful.
