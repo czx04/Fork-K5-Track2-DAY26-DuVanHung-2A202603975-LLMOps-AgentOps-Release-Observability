@@ -1,0 +1,16 @@
+Verified via Langfuse observations v2 API
+CP2 | T001 | v1-417e8368 | 2a056c4c573fb88dd142dd782cca2b06 | escalate=True, priority=P2
+  lookup_order: DEFAULT
+CP2 | T019 | v1-417e8368 | bbd834d7b869d0c77bb785c0bd9fa10b | escalate=False, priority=P2
+CP4 v1 | T001 | v1-417e8368 | 7b3f08387f570d247e6faad5eca65398 | escalate=True, priority=P2
+  lookup_order: DEFAULT
+CP4 v2 | T001 | cand-3a68348a | f07c950205999b8b3794d695c3476853 | escalate=False, priority=P2
+  lookup_order: DEFAULT
+CP5 candidate | T001 | cand-e63d8879 | 38e3cc0c7814da1e9838e5060b65eb32 | escalate=False, priority=P3
+  lookup_order: ERROR 400 Bad Request: missing required parameter 'order_id'
+CP5 candidate | T003 | cand-e63d8879 | 2daff4aca89474b8722da02a29d2fd4a | escalate=True, priority=P3
+  lookup_order: ERROR 400 Bad Request: missing required parameter 'order_id'
+CP5 production | T001 | v3-e63d8879 | 40cf52bedd305eb917fbf046e0904bf7 | escalate=False, priority=P3
+  lookup_order: ERROR 400 Bad Request: missing required parameter 'order_id'
+CP5 production | T003 | v3-e63d8879 | b893ffbe544c3909d1a71e5439a93f2c | escalate=True, priority=P3
+  lookup_order: ERROR 400 Bad Request: missing required parameter 'order_id'

@@ -18,6 +18,15 @@
       "commit_message": "Thêm quy tắc escalate cho sự cố nghiêm trọng và giữ luồng xử lý thường cho ticket P2.",
       "created_at": "2026-12-12T08:36:27+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:e63d88795c6b49b7",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Đồng bộ naming camelCase theo Order API v2",
+      "created_at": "2026-12-12T08:41:32+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T08:37:58+00:00",
       "reason": "rel-032a602cc9: gate PASS"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T08:42:50+00:00",
+      "reason": "rel-e4451b010a: emergency-promotion-v1: Diễn tập Day 26: giả lập yêu cầu khẩn từ Sales để quan sát lỗi tool trước khi rollback. (INC-26)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T08:42:54+00:00",
+      "reason": "rollback: Diễn tập Day 26: khôi phục schema order_id sau khi xác nhận regression tool và độ trễ. (INC-26)"
     }
   ]
 }
